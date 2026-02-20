@@ -1,0 +1,14 @@
+body{
+    color: purple;
+    font-size: 22px;
+}
+p{
+    color: green;
+}
+.gray{
+    color: gray;
+}
+.highligth { 
+text-transform: uppercase;
+background-color: gold;
+}
